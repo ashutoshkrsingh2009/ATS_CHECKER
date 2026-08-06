@@ -274,7 +274,7 @@ const InputComp = ({ setAiRes, setStatus, status, onResetReport }) => {
   const uploadButtonLabel = resumeFile ? resumeFile.name : "Choose PDF";
 
   return (
-    <section className="panel flex min-h-[640px] flex-col rounded-2xl p-5 sm:p-6">
+    <section className="panel flex `min-h-160` flex-col rounded-2xl p-5 sm:p-6">
       <div className="flex items-start justify-between gap-4 border-b border-slate-200 pb-5">
         <div>
           <p className="text-sm font-semibold text-emerald-600">Resume input</p>

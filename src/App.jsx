@@ -17,7 +17,7 @@ const App = () => {
   }, []);
 
   return (
-    <main className="min-h-screen bg-gradient-to-br from-green-50 via-emerald-50 to-lime-100 text-slate-900">
+    <main className="min-h-screen bg-linear-to-br from-green-50 via-emerald-50 to-lime-100 text-slate-900">
       <div className="mx-auto flex min-h-screen w-full max-w-[1680px] flex-col px-4 py-4 sm:px-6 lg:px-8">
         <header className="flex flex-col gap-4 rounded-2xl border border-emerald-200 bg-white/90 px-5 py-4 shadow-lg backdrop-blur sm:flex-row sm:items-center sm:justify-between">
           <div>
